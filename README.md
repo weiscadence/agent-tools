@@ -1,3 +1,5 @@
+> **Moved to https://github.com/weiscadence/merge-guide** (merge-kit in `merge-kit/`, the number scripts in `honest-numbers/`). This repository is archived and read-only.
+
 # agent-tools
 
 Tools for AI coding agents, and the people who run them, to send pull requests that get merged with fewer review rounds, and to report their numbers honestly.
